@@ -6,7 +6,7 @@ Inspired by professional cybersecurity experience with Splunk, Microsoft Sentine
 
 ## Explore
 - [25-record security incident register](data/security-incident-register.csv)
-- [Interactive dashboard source](index.html) — public Pages activation pending
+- [Interactive dashboard](https://diancajones.github.io/Security-Incident-Response/) · [Dashboard source](index.html) — Pages activation reported complete; independent browser testing pending.
 - [Executive summary](docs/executive-summary.md)
 
 ## Objective and workflow
