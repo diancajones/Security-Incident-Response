@@ -1,2 +1,17 @@
-# Security-Incident-Response
-Cybersecurity operations, SIEM monitoring, threat detection, incident investigation, digital forensics, incident response, security reporting and threat mitigation.
+# Security Operations & Incident Response
+
+**Dianca Jones | Independent Jamko-aligned cybersecurity portfolio simulation**
+
+Inspired by professional cybersecurity experience with Splunk, Microsoft Sentinel, CrowdStrike, Microsoft Defender, Wireshark, Active Directory, Microsoft Purview, ServiceNow, ServiceDesk Simulator, Python and MySQL. This project uses an Excel-compatible CSV and browser dashboard; it does not connect to these tools or reproduce employer data.
+
+## Explore
+- [25-record security incident register](data/security-incident-register.csv)
+- [Interactive dashboard source](index.html) — public Pages activation pending
+- [Executive summary](docs/executive-summary.md)
+
+## Objective and workflow
+Demonstrate alert triage, evidence-based investigation, authorized containment, recovery validation, case documentation and executive reporting across phishing, malware, network activity, unauthorized access and data exposure. Severity and assessment are distinct; contained findings remain open until validated closure. All timestamps and evidence are fictional. No real scanning, incident response or production actions occurred.
+
+Metrics are calculated from simulated records. Narration deferred to final portfolio phase.
+
+[Professional portfolio](https://github.com/diancajones)
